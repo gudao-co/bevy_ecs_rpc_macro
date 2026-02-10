@@ -1,0 +1,16 @@
+[package]
+name = "bevy_ecs_rpc_macro"
+version = "0.1.0"
+edition = "2024"
+description = "Procedural macros for Bevy ECS RPC serialization"
+license = "MIT"
+repository = "https://github.com/gudao-co/bevy_ecs_rpc_macro.git"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1.0"
+quote = "1.0"
+syn = { version = "2.0", features = ["full", "derive"] }
+rmp-serde = "1.2"
